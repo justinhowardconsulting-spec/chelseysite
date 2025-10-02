@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "tagline": "Boho • Natural • Heartfelt",
+    "title": "Timeless, earthy photos for couples, families, and wild‑hearted celebrations.",
+    "lead": "5 years behind the lens, capturing authentic connection with a warm, bohemian feel. Serving Northern California and beyond.",
+    "hero_image": "/images/hero.jpg"
+  },
+  "portfolio": [
+    {
+      "image": "/images/portfolio-1.jpg",
+      "alt": "Senior portrait with sun hat in oak grasslands"
+    },
+    {
+      "image": "/images/portfolio-2.jpg",
+      "alt": "Mother kissing toddler at sunset on a cozy blanket"
+    },
+    {
+      "image": "/images/portfolio-3.jpg",
+      "alt": "Close embrace at sunset, cozy flannel textures"
+    },
+    {
+      "image": "/images/portfolio-4.jpg",
+      "alt": "Playful kiss in autumn leaves"
+    }
+  ],
+  "services": [
+    {
+      "label": "Couples",
+      "title": "Golden‑hour sessions",
+      "text": "Warm, candid sessions in nature—perfect for engagements or just because."
+    },
+    {
+      "label": "Families",
+      "title": "Playful + kid‑led",
+      "text": "Relaxed, movement‑based prompts to capture connection and personality."
+    },
+    {
+      "label": "Elopements",
+      "title": "Intimate adventures",
+      "text": "Vows in wild places with a boho, earthy edit. Permits + planning guidance available."
+    },
+    {
+      "label": "Events",
+      "title": "Small gatherings",
+      "text": "From showers to receptions—focused on people, details, and joy."
+    }
+  ],
+  "about": {
+    "image": "/images/chelsey.jpg",
+    "title": "Hi, I'm Chelsey.",
+    "sub": "I’m a Northern California photographer with 5+ years of experience capturing honest, unposed moments for couples and families.",
+    "body": "My edit is warm and earthy—sun‑baked tones, soft textures, and a little wild. I often shoot in golden light and build relaxed, movement‑based prompts so you look like you, not a pose."
+  },
+  "payments": {
+    "deposit_link": "",
+    "balance_link": "",
+    "paypal_handle": ""
+  },
+  "contact": {
+    "email": "chelseyevelynphotography@gmail.com"
+  },
+  "social": {
+    "instagram": "https://instagram.com/chelseyevelynphotography"
+  }
+}

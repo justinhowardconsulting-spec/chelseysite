@@ -1,0 +1,64 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "site"
+    label: "Site Content"
+    files:
+      - file: "data/site.json"
+        label: "Site Settings & Content"
+        name: "site"
+        format: "json"
+        fields:
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - {label: "Tagline", name: "tagline", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Lead", name: "lead", widget: "text"}
+              - {label: "Hero Image", name: "hero_image", widget: "image"}
+          - label: "Portfolio"
+            name: "portfolio"
+            widget: "list"
+            fields:
+              - {label: "Image", name: "image", widget: "image"}
+              - {label: "Alt Text", name: "alt", widget: "string"}
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - {label: "Label (e.g., Couples)", name: "label", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Text", name: "text", widget: "text"}
+          - label: "About"
+            name: "about"
+            widget: "object"
+            fields:
+              - {label: "Image", name: "image", widget: "image", required: false}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Subheading", name: "sub", widget: "text"}
+              - {label: "Body", name: "body", widget: "text"}
+          - label: "Payments"
+            name: "payments"
+            widget: "object"
+            fields:
+              - {label: "Stripe Deposit Link", name: "deposit_link", widget: "string", required: false}
+              - {label: "Stripe Balance Link", name: "balance_link", widget: "string", required: false}
+              - {label: "PayPal.me Handle", name: "paypal_handle", widget: "string", required: false}
+          - label: "Contact"
+            name: "contact"
+            widget: "object"
+            fields:
+              - {label: "Email", name: "email", widget: "string"}
+          - label: "Social"
+            name: "social"
+            widget: "object"
+            fields:
+              - {label: "Instagram URL", name: "instagram", widget: "string"}
